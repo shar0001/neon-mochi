@@ -1,0 +1,67 @@
+{
+  "expo": {
+    "name": "ちりつも",
+    "slug": "neon-mochi",
+    "version": "1.0.0",
+    "runtimeVersion": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/mochi-icon.png",
+    "scheme": "neonmochi",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/splash-icon.png",
+      "imageSize": 200,
+      "resizeMode": "contain",
+      "backgroundColor": "#1A1A1A"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.neonmochi.app",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSMotionUsageDescription": "デバイスの傾きを使ってペットのアニメーションをインタラクティブにします。",
+        "UIRequiresFullScreen": true
+      },
+      "config": {
+        "usesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/mochi-icon.png",
+        "backgroundColor": "#1A1A2E"
+      },
+      "package": "com.neonmochi.app",
+      "versionCode": 1,
+      "permissions": [
+        "android.permission.VIBRATE"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-sensors",
+        {
+          "motionPermission": "デバイスの傾きを使ってペットのアニメーションをインタラクティブにします。"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "e1457a1c-61b8-4223-96bb-b404bf690763"
+      }
+    },
+    "owner": "7nika"
+  }
+}
